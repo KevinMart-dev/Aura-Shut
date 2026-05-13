@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Aura & Shutter</title>
+    <style>
+        body {
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: white;
+            background-color: #000;
+            overflow-x: hidden;
+        }
+
+        /* Fondo con el mismo estilo que paquetes */
+        .page-container {
+            min-height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.9)), 
+                        url('https://images.unsplash.com/photo-1452784444945-3f422708fe5e?q=80&w=1472&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            display: flex;
+            flex-direction: column;
+        }
+
+        nav {
+            background: rgba(0,0,0,0.9);
+            padding: 20px 0;
+            text-align: center;
+            border-bottom: 1px solid #d4af37;
+        }
+
+        nav a {
+            color: #d4af37;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: 0.3s;
+        }
+
+        nav a:hover { color: white; }
+
+        .contact-section {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .header-title h1 {
+            font-size: 3.5rem;
+            letter-spacing: 8px;
+            margin-bottom: 10px;
+            color: #d4af37;
+            text-transform: uppercase;
+        }
+
+        .subtitle {
+            color: #aaa;
+            font-size: 1.1rem;
+            margin-bottom: 50px;
+            letter-spacing: 1px;
+        }
+
+        /* Contenedor de métodos de contacto */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            width: 100%;
+            max-width: 1000px;
+        }
+
+        .contact-card {
+            background: rgba(20, 20, 20, 0.8);
+            padding: 40px;
+            border-radius: 20px;
+            border: 1px solid #333;
+            transition: 0.4s;
+        }
+
+        .contact-card:hover {
+            border-color: #d4af37;
+            transform: translateY(-10px);
+            background: rgba(30, 30, 30, 0.9);
+        }
+
+        .contact-card h3 {
+            color: #d4af37;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .contact-card p, .contact-card a {
+            color: #ddd;
+            text-decoration: none;
+            font-size: 1.1rem;
+            transition: 0.3s;
+        }
+
+        .contact-card a:hover {
+            color: #fff;
+        }
+
+        .social-links {
+            margin-top: 15px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .social-links a {
+            font-weight: bold;
+            border-bottom: 1px solid transparent;
+        }
+
+        .social-links a:hover {
+            border-bottom: 1px solid #d4af37;
+        }
+
+        /* Sección del Eslógan */
+        .slogan-container {
+            margin-top: 80px;
+            padding: 40px;
+            border-top: 1px solid rgba(212, 175, 55, 0.3);
+        }
+
+        .slogan {
+            font-family: 'Georgia', serif;
+            font-style: italic;
+            font-size: 2rem;
+            color: #d4af37;
+            text-shadow: 0 0 15px rgba(212, 175, 55, 0.4);
+        }
+
+        .slogan-sub {
+            margin-top: 10px;
+            color: #888;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            font-size: 0.8rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="page-container">
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="paquetes.html">Paquetes</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+
+        <main class="contact-section">
+            <div class="header-title">
+                <h1>Hablemos</h1>
+            </div>
+            <p class="subtitle">Estamos listos para capturar tu próxima gran historia</p>
+
+            <div class="contact-grid">
+                <!-- Apartado de Correo -->
+                <div class="contact-card">
+                    <h3>Email</h3>
+                    <p>Escríbenos para cotizaciones:</p>
+                    <a href="mailto:contacto@aurashutter.com">contacto@aurashutter.com</a>
+                </div>
+
+                <!-- Apartado de Redes Sociales -->
+                <div class="contact-card">
+                    <h3>Síguenos</h3>
+                    <p>Explora nuestro portafolio:</p>
+                    <div class="social-links">
+                        <a href="#">FB</a>
+                        <a href="#">IG</a>
+                        <a href="#">TW</a>
+                    </div>
+                </div>
+
+                <!-- Apartado de Ubicación/Horario -->
+                <div class="contact-card">
+                    <h3>Horario</h3>
+                    <p>Lunes a Sábado</p>
+                    <p>09:00 AM - 08:00 PM</p>
+                </div>
+            </div>
+
+            <!-- Sección del Eslógan -->
+            <div class="slogan-container">
+                <p class="slogan">"No solo tomamos fotos, congelamos el aura de tus mejores momentos."</p>
+                <p class="slogan-sub">Aura & Shutter • Fotografía Profesional</p>
+            </div>
+        </main>
+    </div>
+
+</body>
+</html>
